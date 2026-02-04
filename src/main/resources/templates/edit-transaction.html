@@ -14,7 +14,6 @@
     <div class="card-body">
       <form th:action="@{/transactions/update/{id}(id=${transaction.id})}"
             th:object="${transaction}" method="post">
-        <!-- Поля формы аналогичны add-transaction.html -->
         <!-- Описание -->
         <div class="mb-3">
           <label for="description" class="form-label">Описание *</label>

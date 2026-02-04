@@ -8,7 +8,7 @@ import org.springframework.ui.Model;
 import org.springframework.validation.BindingResult;
 import org.springframework.web.bind.annotation.*;
 
-import jakarta.validation.Valid;  // Изменено с javax.validation на jakarta.validation
+import jakarta.validation.Valid;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.List;
@@ -93,7 +93,7 @@ public class TransactionController {
         List<Transaction> transactions = transactionService.getAllTransactions()
                 .stream()
                 .filter(t -> t.getType().equals(type))
-                .toList();  // Метод toList() доступен в Java 16+
+                .toList();
 
         BigDecimal filteredBalance = BigDecimal.ZERO;
         for (Transaction transaction : transactions) {
